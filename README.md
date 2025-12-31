@@ -1,2 +1,14 @@
-# ai-followup-system
-Market validation and system design for an AI-assisted follow-up operation
+# AI-Assisted Follow-Up System
+
+## Purpose
+This repository documents the validation, design, and iteration of a follow-up system
+to reduce missed leads and response delays for small to mid-sized clinics.
+
+## Scope
+- Market validation
+- Outreach experiments
+- System workflow
+- Lessons learned
+
+## Status
+Market validation in progress
